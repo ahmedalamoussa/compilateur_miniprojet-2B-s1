@@ -1,0 +1,19 @@
+program demo;
+var a, b: integer;
+var ch: char;
+
+begin
+    read(a);
+    readln(b);
+    ch := ch;
+    a := a + 2;
+    if a >= b then
+        write(a)
+    else
+        writeln(b);
+    while a < 10 do
+    begin
+        a := a + 1;
+        write(a);
+    end
+end.
