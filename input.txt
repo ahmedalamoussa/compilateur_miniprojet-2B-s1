@@ -1,19 +1,18 @@
-program demo;
-var a, b: integer;
-var ch: char;
+program fibonacci;
+var n, a, b, temp: integer;
+var result: char;
 
 begin
-    read(a);
-    readln(b);
-    ch := ch;
-    a := a + 2;
-    if a >= b then
-        write(a)
-    else
-        writeln(b);
-    while a < 10 do
+    read(n);
+    a := 0;
+    b := 1;
+    while n > 0 do
     begin
-        a := a + 1;
-        write(a);
-    end
+        temp := a + b;
+        a := b;
+        b := temp;
+        n := n - 1;
+        write(a)
+    end;
+    writeln(result)
 end.
